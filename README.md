@@ -23,3 +23,6 @@ See private QA results for actual test evidence. Protected HTML encoding is reve
 
 ## v1.9 • gameplay and completion
 16 illustrated modules. Four new full-art cards, 35 original completion counters with estimated weighting, 55 reported PS5 trophies with spoiler controls, side activity tracker, searchable gameplay/cheat reference, garage planner and personal collection comparison. New source summaries reviewed 2026-12-01, game build unverified. New tracking fields are optional in old JSON backups. All gameplay IDs, original assets and storage key retained. External source pages may change; verify against your game.
+
+### v1.9 uniform artwork refinement
+Owner-approved replacement sheet for the original 12 cards, cropped at sheet gutters only and proportionally fitted on a dark 4:3 backing. Four new v1.9 cards, game data and navigation code unchanged. Cache revision `1.9-uniform-tiles-r2`.
