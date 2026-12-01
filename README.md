@@ -1,8 +1,11 @@
-# MiRo GTA 6 Special Edition v1.7
+# MiRo GTA 6 Special Edition v1.8
 
 **All-in-One Story Walkthrough & Completion Edition** — unofficial independent companion by MiRo Digital Tools.
 
 ## Release scope
+
+Illustrated 12-module navigation: two-column mobile grid and four-column desktop grid. The menu opens on Dashboard and collapses in other modules; expand Explore modules to navigate. All thumbnails use locally stored original generated artwork, cropped to avoid misleading illustrative statistics. A single WebP sprite is cached offline and embedded in each standalone edition. This release adds visual navigation only; no new gameplay claims or research.
+
 
 Fresh sessions start at Prologue with zero personal progress. Returning sessions retain the existing local storage key and JSON format. Story Walkthrough follows the selected current chapter on launch; the Chapter 3 cache shortcut only displays when browsing Chapter 3. Refresh App checks for PWA updates and reloads without clearing personal data. Reset browsing filters clears transient searches, filters and expanded task cards and returns to Dashboard, without changing saved chapter, notes, completion or planning settings. Numbered source links use Link #01, Link #02, etc.; URLs and source numbers are unchanged. Existing support artwork and donation links are unchanged.
 
