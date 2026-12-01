@@ -1,4 +1,4 @@
-# MiRo GTA 6 Special Edition v1.8
+# MiRo GTA 6 Special Edition v1.9
 
 **All-in-One Story Walkthrough & Completion Edition** — unofficial independent companion by MiRo Digital Tools.
 
@@ -20,3 +20,6 @@ Publish only the PWA distribution files to markeumir/miro-gta6-special-edition m
 ## QA
 
 See private QA results for actual test evidence. Protected HTML encoding is reversible. No change to gameplay claims or research.
+
+## v1.9 • gameplay and completion
+16 illustrated modules. Four new full-art cards, 35 original completion counters with estimated weighting, 55 reported PS5 trophies with spoiler controls, side activity tracker, searchable gameplay/cheat reference, garage planner and personal collection comparison. New source summaries reviewed 2026-12-01, game build unverified. New tracking fields are optional in old JSON backups. All gameplay IDs, original assets and storage key retained. External source pages may change; verify against your game.
