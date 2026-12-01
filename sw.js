@@ -1,7 +1,7 @@
 /* MiRo GTA 6 Special Edition — offline app shell v1.9 */
 'use strict';
 const PREFIX = 'miro-gta6-se-pwa-';
-const CACHE = PREFIX + '1.9-uniform-tiles-r2';
+const CACHE = PREFIX + '1.9-ui-fix-r3';
 const SHELL = ['index.html','manifest.webmanifest','pwa.js','icon-192.png','icon-512.png','icon-maskable.png','apple-touch-icon.png','assets/miro-gta6-support.jpg','assets/module-thumbnails.webp','assets/module-thumbnails-v19.webp'];
 const scope = new URL(self.registration.scope);
 const urlFor = p => new URL(p,scope).href;

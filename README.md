@@ -26,3 +26,9 @@ See private QA results for actual test evidence. Protected HTML encoding is reve
 
 ### v1.9 uniform artwork refinement
 Owner-approved replacement sheet for the original 12 cards, cropped at sheet gutters only and proportionally fitted on a dark 4:3 backing. Four new v1.9 cards, game data and navigation code unchanged. Cache revision `1.9-uniform-tiles-r2`.
+
+## v1.9 UI refinement (cache 1.9-ui-fix-r3)
+
+- Startup splash displays v1.9; its runtime label follows the document title.
+- Current module has a persistent white/cyan outline and glow, independent of hover or focus; the artwork, navigation and saved progress are unchanged.
+- No gameplay content, support artwork, storage schema or module artwork changes.
