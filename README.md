@@ -32,3 +32,10 @@ Owner-approved replacement sheet for the original 12 cards, cropped at sheet gut
 - Startup splash displays v1.9; its runtime label follows the document title.
 - Current module has a persistent white/cyan outline and glow, independent of hover or focus; the artwork, navigation and saved progress are unchanged.
 - No gameplay content, support artwork, storage schema or module artwork changes.
+
+## v1.9 navigation refinement R4 (revised candidate)
+
+- Supersedes the unpublished persistent-glow R4 proposal: all 16 cards have the same neutral resting border. White/cyan glow is temporary press feedback only; keyboard focus remains visible. Startup focus moves to the menu summary rather than the Dashboard card.
+- Selection opens the module immediately with the original menu behavior. The existing pink module name identifies the current page; accessible aria-current remains synchronized.
+- No gameplay content, artwork, support assets, saved progress, storage keys or PWA identity changes.
+- Cache revision `1.9-nav-fix-r4`. Candidate not published; owner-device confirmation remains required.
